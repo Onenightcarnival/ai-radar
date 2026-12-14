@@ -270,6 +270,8 @@ title: 报告索引
 
 ### 最新周报
 
+- [2026-W51](./github/weekly/2026/2026-W51.md)
+
 - [2026-W50](./github/weekly/2026/2026-W50.md)
 - [2026-W49](./github/weekly/2026/2026-W49.md)
 - [2026-W48](./github/weekly/2026/2026-W48.md)
