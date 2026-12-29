@@ -625,6 +625,7 @@ title: 报告索引
 
 ### 最新周报
 
+- [2026-W53](./anthropic/weekly/2026/2026-W53.md)
 - [2026-W52](./anthropic/weekly/2026/2026-W52.md)
 - [2026-W51](./anthropic/weekly/2026/2026-W51.md)
 - [2026-W50](./anthropic/weekly/2026/2026-W50.md)
